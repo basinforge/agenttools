@@ -6,6 +6,7 @@ import { record_validate } from "./record_validate";
 import { regex_test_explain } from "./regex_test_explain";
 import { openapi_breaking_diff } from "./openapi_breaking_diff";
 import { api_endpoint_probe } from "./api_endpoint_probe";
+import { package_resolver } from "./package_resolver";
 
 /**
  * The tool registry. Adding a tool to the suite = one new file in src/tools/
@@ -20,6 +21,7 @@ export const tools: Tool[] = [
   regex_test_explain,
   openapi_breaking_diff,
   api_endpoint_probe,
+  package_resolver,
 ];
 
 export const toolByName = new Map(tools.map((t) => [t.name, t]));
