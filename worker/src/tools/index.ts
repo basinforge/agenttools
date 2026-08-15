@@ -8,6 +8,7 @@ import { openapi_breaking_diff } from "./openapi_breaking_diff";
 import { api_endpoint_probe } from "./api_endpoint_probe";
 import { package_resolver } from "./package_resolver";
 import { vuln_lookup } from "./vuln_lookup";
+import { sql_validate_against_schema } from "./sql_validate_against_schema";
 
 /**
  * The tool registry. Adding a tool to the suite = one new file in src/tools/
@@ -24,6 +25,7 @@ export const tools: Tool[] = [
   api_endpoint_probe,
   package_resolver,
   vuln_lookup,
+  sql_validate_against_schema,
 ];
 
 export const toolByName = new Map(tools.map((t) => [t.name, t]));
