@@ -6,6 +6,7 @@ import { record_validate } from "./record_validate";
 import { unit_normalize } from "./unit_normalize";
 import { date_normalize } from "./date_normalize";
 import { phone_normalize } from "./phone_normalize";
+import { currency_convert_historical } from "./currency_convert_historical";
 
 /**
  * The tool registry. Adding a tool to the suite = one new file in src/tools/
@@ -20,6 +21,7 @@ export const tools: Tool[] = [
   unit_normalize,
   date_normalize,
   phone_normalize,
+  currency_convert_historical,
 ];
 
 export const toolByName = new Map(tools.map((t) => [t.name, t]));
