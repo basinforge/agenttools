@@ -3,6 +3,7 @@ import { json_validate_repair } from "./json_validate_repair";
 import { payload_sign_verify } from "./payload_sign_verify";
 import { file_material_diff } from "./file_material_diff";
 import { record_validate } from "./record_validate";
+import { citation_verifier } from "./citation_verifier";
 
 /**
  * The tool registry. Adding a tool to the suite = one new file in src/tools/
@@ -14,6 +15,7 @@ export const tools: Tool[] = [
   payload_sign_verify,
   file_material_diff,
   record_validate,
+  citation_verifier,
 ];
 
 export const toolByName = new Map(tools.map((t) => [t.name, t]));
