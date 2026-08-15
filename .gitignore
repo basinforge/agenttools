@@ -3,3 +3,12 @@ node_modules/
 .dev.vars
 nohup.out
 .claude/
+
+# private planning docs — not part of the public repo
+DECISIONS.md
+HYPOTHESES/
+MANUAL-STEPS.md
+PROJECT.md
+docs/
+weekly-report.md
+scripts/
