@@ -5,6 +5,7 @@ import { file_material_diff } from "./file_material_diff";
 import { record_validate } from "./record_validate";
 import { unit_normalize } from "./unit_normalize";
 import { date_normalize } from "./date_normalize";
+import { phone_normalize } from "./phone_normalize";
 
 /**
  * The tool registry. Adding a tool to the suite = one new file in src/tools/
@@ -18,6 +19,7 @@ export const tools: Tool[] = [
   record_validate,
   unit_normalize,
   date_normalize,
+  phone_normalize,
 ];
 
 export const toolByName = new Map(tools.map((t) => [t.name, t]));
