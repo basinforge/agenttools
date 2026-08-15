@@ -1,0 +1,27 @@
+{
+  // agenttools worker — all tools + MCP server in one Worker.
+  // Before first deploy: run `npx wrangler d1 create agenttools-log` and paste the
+  // real database_id below (see MANUAL-STEPS.md; requires `wrangler login`).
+  "name": "agenttools",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "agenttools-log",
+      "database_id": "LOCAL-DEV-PLACEHOLDER"
+    }
+  ],
+  "vars": {
+    // Payment network: "base-sepolia" (testnet) until launch, then "base".
+    "X402_NETWORK": "base-sepolia",
+    "FACILITATOR_URL": "https://x402.org/facilitator",
+    // Daily free-tier quota per API key.
+    "FREE_DAILY_QUOTA": "1000"
+  }
+  // Secrets (set with `npx wrangler secret put NAME`, or .dev.vars locally):
+  //   PAY_TO_ADDRESS  — 0x… wallet that receives USDC. If unset, payments are
+  //                     DISABLED and anonymous calls are treated as free (dev mode).
+  //   FREE_API_KEYS   — comma-separated list of valid free-tier keys.
+}
