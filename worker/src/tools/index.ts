@@ -8,6 +8,7 @@ import { page_changed_since } from "./page_changed_since";
 import { canonical_url_resolve } from "./canonical_url_resolve";
 import { html_table_extract } from "./html_table_extract";
 import { url_alive } from "./url_alive";
+import { robots_llmstxt_check } from "./robots_llmstxt_check";
 
 /**
  * The tool registry. Adding a tool to the suite = one new file in src/tools/
@@ -24,6 +25,7 @@ export const tools: Tool[] = [
   canonical_url_resolve,
   html_table_extract,
   url_alive,
+  robots_llmstxt_check,
 ];
 
 export const toolByName = new Map(tools.map((t) => [t.name, t]));
