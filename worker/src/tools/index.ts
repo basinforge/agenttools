@@ -6,6 +6,7 @@ import { record_validate } from "./record_validate";
 import { citation_verifier } from "./citation_verifier";
 import { page_changed_since } from "./page_changed_since";
 import { canonical_url_resolve } from "./canonical_url_resolve";
+import { html_table_extract } from "./html_table_extract";
 
 /**
  * The tool registry. Adding a tool to the suite = one new file in src/tools/
@@ -20,6 +21,7 @@ export const tools: Tool[] = [
   citation_verifier,
   page_changed_since,
   canonical_url_resolve,
+  html_table_extract,
 ];
 
 export const toolByName = new Map(tools.map((t) => [t.name, t]));
